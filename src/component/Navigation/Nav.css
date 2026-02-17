@@ -1,0 +1,94 @@
+nav{
+     height: 100px; 
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px;
+    position: fixed;
+    top: 0;
+    
+}
+.active{
+    color: rgb(85, 193, 193);
+    border-bottom: 2px solid white;
+}
+ul li a.active{
+    color:rgb(85, 193, 193) ;
+    border-bottom: 2px solid white;
+}
+ul li a:hover{
+    color:rgb(85, 193, 193) ;
+    border-bottom: 2px solid white;
+}
+ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    list-style: none;
+    gap: 20px;
+    color: white;
+
+}
+ul li a{
+    color:white ;
+    cursor: pointer;
+    text-decoration: none;
+}
+nav h1{
+    font-size: 30px;
+    background: linear-gradient(to right,rgb(65, 215, 208),white);
+    background-clip: text;
+    color: transparent;
+}
+.hamburger{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex-direction: column;
+    display: none;
+}
+.ham{
+    width: 40px;
+    height: 2px;
+    background-color: rgb(105, 149, 149);
+    transition: all 0.5s;
+}
+.mobilemenu{
+    position: absolute;
+    top: 80px;
+    width: 100%;
+    margin-top: 18%;
+    height: 30vh;
+    background-color:  rgba(17, 22, 23, 0.406);
+    backdrop-filter: blur(7px);
+    right: 0;
+    transform: translateX(100%);
+    flex-direction: column;
+    transition: all 0.5s;
+}
+.activemobile{
+     transform: translateX(0%);
+}
+.activeham .ham:nth-child(1){
+    transform: rotate(45deg);
+    position: relative;
+    top: 8px;
+}
+.activeham .ham:nth-child(2){
+    opacity: 0;
+}
+.activeham .ham:nth-child(3){
+    transform: rotate(-45deg);
+    position: relative;
+    top: -12px;
+}
+@media (max-width:750px) {
+    .desktopmenu{
+        display: none;
+    }
+    .hamburger{
+        display: flex;
+    }
+}
